@@ -1,0 +1,618 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "replicates_per_case": 250000,
+  "checks": [
+    {
+      "design": {
+        "sigma": 3.54,
+        "superiority": 2.1,
+        "max_cycles": 7,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 0.0,
+      "seed": 713176,
+      "critical_values": [
+        3.485459646389472,
+        2.7854583929589767,
+        2.380198194685636,
+        2.111339690963073,
+        1.9168226856653587,
+        1.7677822985860852
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 0.0034083771008502645,
+          "simulated": 0.003452,
+          "mcse_under_model": 0.00011656346025043464
+        },
+        "equivalent": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "b": {
+          "integrated": 0.003408377100850267,
+          "simulated": 0.003256,
+          "mcse_under_model": 0.00011656346025043469
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.9931832457982994,
+          "simulated": 0.993292,
+          "mcse_under_model": 0.00016456349612054526
+        }
+      },
+      "simulated_cycles": 6.990088,
+      "integrated_cycles": 6.989993447829194,
+      "uncalibrated_sample_sd_b": 0.055068
+    },
+    {
+      "design": {
+        "sigma": 3.54,
+        "superiority": 2.1,
+        "max_cycles": 7,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 2.1,
+      "seed": 713177,
+      "critical_values": [
+        3.485459646389472,
+        2.7854583929589767,
+        2.380198194685636,
+        2.111339690963073,
+        1.9168226856653587,
+        1.7677822985860852
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 9.613763164741907e-05,
+          "simulated": 8.8e-05,
+          "mcse_under_model": 1.9609017232202158e-05
+        },
+        "equivalent": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "b": {
+          "integrated": 0.04999999999979279,
+          "simulated": 0.050312,
+          "mcse_under_model": 0.0004358898943532117
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.9499038623685598,
+          "simulated": 0.9496,
+          "mcse_under_model": 0.0004362866700959449
+        }
+      },
+      "simulated_cycles": 6.931976,
+      "integrated_cycles": 6.932646263405978,
+      "uncalibrated_sample_sd_b": 0.176328
+    },
+    {
+      "design": {
+        "sigma": 3.54,
+        "superiority": 2.1,
+        "max_cycles": 7,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 6.9,
+      "seed": 713178,
+      "critical_values": [
+        3.485459646389472,
+        2.7854583929589767,
+        2.380198194685636,
+        2.111339690963073,
+        1.9168226856653587,
+        1.7677822985860852
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 4.028798880532138e-09,
+          "simulated": 0.0,
+          "mcse_under_model": 1.2694563977232013e-07
+        },
+        "equivalent": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "b": {
+          "integrated": 0.7992578973778757,
+          "simulated": 0.79894,
+          "mcse_under_model": 0.0008011110056839136
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.2007420985933255,
+          "simulated": 0.20106,
+          "mcse_under_model": 0.0008011109996640244
+        }
+      },
+      "simulated_cycles": 5.310248,
+      "integrated_cycles": 5.30713484485301,
+      "uncalibrated_sample_sd_b": 0.8398
+    },
+    {
+      "design": {
+        "sigma": 3.54,
+        "superiority": 2.1,
+        "max_cycles": 52,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 0.0,
+      "seed": 713179,
+      "critical_values": [
+        9.924979009765643,
+        8.075836577270783,
+        6.96989384323209,
+        6.213073888808263,
+        5.654074452738644,
+        5.220545363054735,
+        4.872369932052308,
+        4.585150195316843,
+        4.343129713753504,
+        4.135660944525565,
+        3.9552774509483,
+        3.7965782836038686,
+        3.6555520259082885,
+        3.529151022511683,
+        3.415014008458676,
+        3.311280003883359,
+        3.2164601552467995,
+        3.1293474251331297,
+        3.0489516358045483,
+        2.974451885092771,
+        2.905161110244066,
+        2.8404993037344526,
+        2.7799729944178795,
+        2.723159334805763,
+        2.6696936216996003,
+        2.619259408535701,
+        2.5715805969606875,
+        2.526415056160536,
+        2.48354943317557,
+        2.4427949002235136,
+        2.403983645525285,
+        2.36696595879551,
+        2.3316077958965407,
+        2.297788732279898,
+        2.265400233946158,
+        2.2343441893115235,
+        2.204531656701451,
+        2.1758817910217263,
+        2.1483209200850775,
+        2.121781746544107,
+        2.0962026557327227,
+        2.0715271131979,
+        2.047703138503184,
+        2.024682844149326,
+        2.0024220302984244,
+        1.9808798274915236,
+        1.960018380784629,
+        1.9398025697454828,
+        1.9201997595969464,
+        1.901179579493373,
+        1.882713724501689
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 6.101468648138184e-06,
+          "simulated": 0.0,
+          "mcse_under_model": 4.940215145201075e-06
+        },
+        "equivalent": {
+          "integrated": 0.8005025470040299,
+          "simulated": 0.801496,
+          "mcse_under_model": 0.0007992451920258033
+        },
+        "b": {
+          "integrated": 6.1014686481381855e-06,
+          "simulated": 1.2e-05,
+          "mcse_under_model": 4.940215145201075e-06
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.19948525005867393,
+          "simulated": 0.198492,
+          "mcse_under_model": 0.0007992268390581043
+        }
+      },
+      "simulated_cycles": 42.658768,
+      "integrated_cycles": 42.65666198876892,
+      "uncalibrated_sample_sd_b": 0.014768
+    },
+    {
+      "design": {
+        "sigma": 4.2,
+        "superiority": 11.1,
+        "max_cycles": 10,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 0.0,
+      "seed": 713180,
+      "critical_values": [
+        4.229195059299925,
+        3.39623065824003,
+        2.9061309239709847,
+        2.578964983169884,
+        2.3417413671766134,
+        2.1598142716952604,
+        2.0146286147486037,
+        1.8952910019811127,
+        1.7949442690986221
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 4.170604141156663e-11,
+          "simulated": 0.0,
+          "mcse_under_model": 1.2916042955925354e-08
+        },
+        "equivalent": {
+          "integrated": 0.9999695902089346,
+          "simulated": 0.999968,
+          "mcse_under_model": 1.1028846958770667e-05
+        },
+        "b": {
+          "integrated": 4.1706041411566634e-11,
+          "simulated": 0.0,
+          "mcse_under_model": 1.2916042955925354e-08
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 3.0409707653249055e-05,
+          "simulated": 3.2e-05,
+          "mcse_under_model": 1.1028831833504308e-05
+        }
+      },
+      "simulated_cycles": 4.54036,
+      "integrated_cycles": 4.541609594598763,
+      "uncalibrated_sample_sd_b": 0.000284
+    },
+    {
+      "design": {
+        "sigma": 4.2,
+        "superiority": 11.1,
+        "max_cycles": 10,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 11.1,
+      "seed": 713181,
+      "critical_values": [
+        4.229195059299925,
+        3.39623065824003,
+        2.9061309239709847,
+        2.578964983169884,
+        2.3417413671766134,
+        2.1598142716952604,
+        2.0146286147486037,
+        1.8952910019811127,
+        1.7949442690986221
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 9.373534584887622e-22,
+          "simulated": 0.0,
+          "mcse_under_model": 6.12324573568222e-14
+        },
+        "equivalent": {
+          "integrated": 0.04995806830013001,
+          "simulated": 0.0501,
+          "mcse_under_model": 0.0004357166956261812
+        },
+        "b": {
+          "integrated": 0.04999999859288111,
+          "simulated": 0.050068,
+          "mcse_under_model": 0.0004358898885433935
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.900041933106989,
+          "simulated": 0.899832,
+          "mcse_under_model": 0.0005998881620969807
+        }
+      },
+      "simulated_cycles": 9.789848,
+      "integrated_cycles": 9.78940885623237,
+      "uncalibrated_sample_sd_b": 0.161672
+    },
+    {
+      "design": {
+        "sigma": 4.2,
+        "superiority": 11.1,
+        "max_cycles": 10,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.0,
+        "future_effect": 0.0
+      },
+      "tau": 15.89,
+      "seed": 713182,
+      "critical_values": [
+        4.229195059299925,
+        3.39623065824003,
+        2.9061309239709847,
+        2.578964983169884,
+        2.3417413671766134,
+        2.1598142716952604,
+        2.0146286147486037,
+        1.8952910019811127,
+        1.7949442690986221
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 8.037003344759464e-27,
+          "simulated": 0.0,
+          "mcse_under_model": 1.792986708791726e-16
+        },
+        "equivalent": {
+          "integrated": 3.022937351027456e-05,
+          "simulated": 3.6e-05,
+          "mcse_under_model": 1.0996082883509334e-05
+        },
+        "b": {
+          "integrated": 0.8006402588094225,
+          "simulated": 0.801156,
+          "mcse_under_model": 0.0007990380085653085
+        },
+        "futility": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "inconclusive": {
+          "integrated": 0.19932951181706735,
+          "simulated": 0.198808,
+          "mcse_under_model": 0.0007989925094413263
+        }
+      },
+      "simulated_cycles": 7.410204,
+      "integrated_cycles": 7.40844887985518,
+      "uncalibrated_sample_sd_b": 0.835164
+    },
+    {
+      "design": {
+        "sigma": 3.54,
+        "superiority": 2.1,
+        "max_cycles": 7,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.2,
+        "future_effect": 0.0
+      },
+      "tau": 6.9,
+      "seed": 713183,
+      "critical_values": [
+        3.485459646389472,
+        2.7854583929589767,
+        2.380198194685636,
+        2.111339690963073,
+        1.9168226856653587,
+        1.7677822985860852
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 8.372125301421841e-10,
+          "simulated": 0.0,
+          "mcse_under_model": 5.7869250191833634e-08
+        },
+        "equivalent": {
+          "integrated": 0.0,
+          "simulated": 0.0,
+          "mcse_under_model": 0.0
+        },
+        "b": {
+          "integrated": 0.01757463596667501,
+          "simulated": 0.017876,
+          "mcse_under_model": 0.00026279853985373557
+        },
+        "futility": {
+          "integrated": 0.9824253585632644,
+          "simulated": 0.982124,
+          "mcse_under_model": 0.00026279858001979973
+        },
+        "inconclusive": {
+          "integrated": 4.632848074266857e-09,
+          "simulated": 0.0,
+          "mcse_under_model": 1.3613005623746103e-07
+        }
+      },
+      "simulated_cycles": 2.0011,
+      "integrated_cycles": 2.0011388755611446,
+      "uncalibrated_sample_sd_b": null
+    },
+    {
+      "design": {
+        "sigma": 4.2,
+        "superiority": 11.1,
+        "max_cycles": 10,
+        "equivalence": null,
+        "looks": null,
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.2,
+        "future_effect": 0.0
+      },
+      "tau": 15.89,
+      "seed": 713184,
+      "critical_values": [
+        4.229195059299925,
+        3.39623065824003,
+        2.9061309239709847,
+        2.578964983169884,
+        2.3417413671766134,
+        2.1598142716952604,
+        2.0146286147486037,
+        1.8952910019811127,
+        1.7949442690986221
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 8.037003344759461e-27,
+          "simulated": 0.0,
+          "mcse_under_model": 1.7929867087917258e-16
+        },
+        "equivalent": {
+          "integrated": 3.019755521426348e-05,
+          "simulated": 2e-05,
+          "mcse_under_model": 1.0990294504138197e-05
+        },
+        "b": {
+          "integrated": 0.35573186582612143,
+          "simulated": 0.354792,
+          "mcse_under_model": 0.0009574689665195165
+        },
+        "futility": {
+          "integrated": 0.6439363388391263,
+          "simulated": 0.644944,
+          "mcse_under_model": 0.0009576686908562653
+        },
+        "inconclusive": {
+          "integrated": 0.00030159777953799835,
+          "simulated": 0.000244,
+          "mcse_under_model": 3.4727903381423766e-05
+        }
+      },
+      "simulated_cycles": 5.97064,
+      "integrated_cycles": 5.971162281471071,
+      "uncalibrated_sample_sd_b": null
+    },
+    {
+      "design": {
+        "sigma": 4.2,
+        "superiority": 11.1,
+        "max_cycles": 10,
+        "equivalence": 6.0,
+        "looks": [
+          2,
+          4,
+          7,
+          10
+        ],
+        "alpha": 0.05,
+        "two_sided": false,
+        "gamma": 0.1,
+        "future_effect": -2.0
+      },
+      "tau": -10.0,
+      "seed": 713185,
+      "critical_values": [
+        4.229195059299925,
+        2.888136548298573,
+        2.085302053752983,
+        1.7040392778065372
+      ],
+      "probabilities": {
+        "a": {
+          "integrated": 6.683660814769141e-05,
+          "simulated": 5.2e-05,
+          "mcse_under_model": 1.6350185444269764e-05
+        },
+        "equivalent": {
+          "integrated": 0.00010361418171695195,
+          "simulated": 0.0001,
+          "mcse_under_model": 2.0357155579137188e-05
+        },
+        "b": {
+          "integrated": 1.0921629264890177e-20,
+          "simulated": 0.0,
+          "mcse_under_model": 2.090131982903489e-13
+        },
+        "futility": {
+          "integrated": 0.9867874196632174,
+          "simulated": 0.986664,
+          "mcse_under_model": 0.0002283681944372
+        },
+        "inconclusive": {
+          "integrated": 0.013042129546917925,
+          "simulated": 0.013184,
+          "mcse_under_model": 0.0002269099592684229
+        }
+      },
+      "simulated_cycles": 4.917212,
+      "integrated_cycles": 4.908615285920639,
+      "uncalibrated_sample_sd_b": null
+    }
+  ],
+  "population": {
+    "protocol": {
+      "null": 0.46,
+      "alternative": 0.93,
+      "target": "B",
+      "alpha": 0.05,
+      "power": 0.8,
+      "conclusive_rate": 0.6,
+      "limit": 100000,
+      "m_star": 7,
+      "w": 5
+    },
+    "size": 0.04017101883904002,
+    "power": 0.9187260604975801,
+    "mean_accrual_ceiling": 12,
+    "enrollment_for_95_percent": 17,
+    "power_at_ceiling": 0.7253894140416247
+  }
+}

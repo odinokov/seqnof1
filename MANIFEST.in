@@ -1,0 +1,6 @@
+include .github/workflows/ci.yml .gitignore
+include CHANGELOG.md CITATION.cff
+recursive-include docs *.md
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include validation *.py *.json *.md *.txt

@@ -1,0 +1,24 @@
+{
+  "start": "2027-04-05",
+  "transition": 2,
+  "layout": "tail",
+  "seed": 2026,
+  "order": [
+    "BA",
+    "AB",
+    "AB",
+    "BA",
+    "AB",
+    "AB"
+  ],
+  "paired_sd": 8,
+  "margin": 10,
+  "alternative": 20,
+  "treatment": "magnesium",
+  "outcome": "deep_sleep_min",
+  "unit": "min",
+  "range": [
+    0,
+    1440
+  ]
+}

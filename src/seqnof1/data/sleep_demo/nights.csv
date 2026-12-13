@@ -1,0 +1,85 @@
+date,condition,magnesium,deep_sleep_min,notes
+2027-04-05,B,yes,79,synthetic demo data
+2027-04-06,B,yes,,"visiting family, tracker not worn"
+2027-04-07,B,yes,80,
+2027-04-08,B,yes,87,
+2027-04-09,B,yes,82,
+2027-04-10,B,no,,washout
+2027-04-11,B,no,,washout
+2027-04-12,A,no,68,
+2027-04-13,A,no,74,
+2027-04-14,A,no,,"movie marathon with friends, tracker not worn"
+2027-04-15,A,no,69,
+2027-04-16,A,no,69,
+2027-04-17,A,no,,washout
+2027-04-18,A,no,,washout
+2027-04-19,A,no,76,
+2027-04-20,A,no,72,
+2027-04-21,A,no,69,
+2027-04-22,A,no,71,
+2027-04-23,A,no,,"party, home at 2am, tracker not worn"
+2027-04-24,A,no,,washout
+2027-04-25,A,no,,washout
+2027-04-26,B,yes,87,
+2027-04-27,B,yes,77,
+2027-04-28,B,yes,,"hiking day trip, tracker left at home"
+2027-04-29,B,yes,78,
+2027-04-30,B,yes,78,
+2027-05-01,B,no,,washout
+2027-05-02,B,no,,washout
+2027-05-03,A,no,64,
+2027-05-04,A,no,72,
+2027-05-05,A,no,70,
+2027-05-06,A,no,70,
+2027-05-07,A,no,,"stayed at a friend's place, tracker not worn"
+2027-05-08,A,no,,washout
+2027-05-09,A,no,,washout
+2027-05-10,B,yes,87,
+2027-05-11,B,yes,80,
+2027-05-12,B,no,85,forgot magnesium
+2027-05-13,B,yes,84,
+2027-05-14,B,yes,89,
+2027-05-15,B,no,,washout
+2027-05-16,B,no,,washout
+2027-05-17,B,yes,75,
+2027-05-18,B,yes,91,
+2027-05-19,B,yes,86,
+2027-05-20,B,yes,,forgot to charge the tracker
+2027-05-21,B,yes,84,
+2027-05-22,B,no,,washout
+2027-05-23,B,no,,washout
+2027-05-24,A,no,79,
+2027-05-25,A,no,71,
+2027-05-26,A,no,73,
+2027-05-27,A,no,,"friends over, late night, tracker not worn"
+2027-05-28,A,no,73,
+2027-05-29,A,no,,washout
+2027-05-30,A,no,,washout
+2027-05-31,A,no,69,
+2027-06-01,A,no,,"late flight, landed after midnight, tracker not worn"
+2027-06-02,A,no,60,
+2027-06-03,A,no,65,
+2027-06-04,A,no,66,
+2027-06-05,A,no,,washout
+2027-06-06,A,no,,washout
+2027-06-07,B,yes,79,
+2027-06-08,B,yes,75,
+2027-06-09,B,no,,forgot magnesium and the tracker
+2027-06-10,B,yes,78,
+2027-06-11,B,yes,84,
+2027-06-12,B,no,,washout
+2027-06-13,B,no,,washout
+2027-06-14,A,no,76,
+2027-06-15,A,no,,listened to Gremlin by Peter Watts (audiobook) in bed
+2027-06-16,A,no,66,
+2027-06-17,A,no,73,
+2027-06-18,A,no,69,
+2027-06-19,A,no,,washout
+2027-06-20,A,no,,washout
+2027-06-21,B,yes,88,
+2027-06-22,B,yes,83,
+2027-06-23,B,yes,,"long drive back from the trip, tracker not worn"
+2027-06-24,B,yes,82,
+2027-06-25,B,yes,79,
+2027-06-26,B,no,,washout
+2027-06-27,B,no,,washout

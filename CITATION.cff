@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use seqnof1, please cite the article in preferred-citation."
+title: "seqnof1"
+version: 0.1.0
+date-released: 2026-12-13
+type: software
+authors:
+  - given-names: "Denis"
+    family-names: "Odinokov"
+    orcid: "https://orcid.org/0000-0001-8681-503X"
+repository-code: "https://github.com/odinokov/seqnof1"
+license: GPL-2.0-only
+preferred-citation:
+  type: article
+  title: "Design and Analysis of N-Of-1 Trials That Incorporate Sequential Monitoring"
+  authors:
+    - family-names: Jiang
+      given-names: Shu
+    - family-names: Arnold
+      given-names: Steven E.
+    - family-names: Betensky
+      given-names: Rebecca A.
+  journal: Statistics in Medicine
+  year: 2025
+  volume: 44
+  doi: 10.1002/sim.70177
+references:
+  - type: article
+    title: "Design and Analysis of N-Of-1 Trials That Incorporate Sequential Monitoring"
+    authors:
+      - family-names: Jiang
+        given-names: Shu
+      - family-names: Arnold
+        given-names: Steven E.
+      - family-names: Betensky
+        given-names: Rebecca A.
+    journal: Statistics in Medicine
+    year: 2025
+    volume: 44
+    doi: 10.1002/sim.70177
