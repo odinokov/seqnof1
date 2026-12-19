@@ -362,8 +362,8 @@ def preview(paired_sd, margin, alternative, *, cycles=None, limit=100):
     return design
 
 
-design = preview(8, 10, 20)              # 6 cycles, B 85.6%, equivalence 70.7%
-capped = preview(8, 10, 20, cycles=4)    # 4 cycles, B 69.7%, equivalence 37.3%
+design = preview(8, 10, 20)  # 6 cycles, B 85.6%, equivalence 70.7%
+capped = preview(8, 10, 20, cycles=4)  # 4 cycles, B 69.7%, equivalence 37.3%
 ```
 
 `limit` (`--limit`) controls how many cycles the automatic planner searches. `cycles` (`--cycles`) fixes the maximum duration. Use the same inputs in the preview and the plan. If you specify a range, the alternative must be less than its width. Both power estimates assume complete records and the specified paired SD.
